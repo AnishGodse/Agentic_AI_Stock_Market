@@ -1,0 +1,12 @@
+groq
+yfinance
+python-dotenv
+requests
+beautifulsoup4
+matplotlib
+streamlit
+plotly
+pandas
+numpy
+ta
+mplfinance
